@@ -1,0 +1,8 @@
+Aenzbi Kit Hardware:
+- ESP32 (WiFi Controller)
+- SIM7600 4G LTE (uplink)
+- TP4056 (Battery charging)
+- 12V Li-Ion Pack
+- Solar MPPT + AC charger
+- DC-DC 5V converter
+- High-gain antenna (50km LoRa option)
